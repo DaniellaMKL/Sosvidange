@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Sosvidange</string>
+    <string name="default_web_client_id">TON_ID_Ici.apps.googleusercontent.com</string>
+    <string name="total" />
+    <string name="filter" />
+    <string name="search_hint" />
+    <string name="title" />
+    <string name="Urgent" />
+    <string name="En_cours" />
+    <string name="Traité" />
+    <string name="Export" />
+    <string name="Recharger" />
+    <string name="Nouveau_signalement" />
+    <string name="Vide" />
+    <string name="empty_desc" />
+    <string-array name="statuts_array">
+        <item>En attente</item>
+        <item>En cours</item>
+        <item>Traité</item>
+    </string-array>
+
+
+</resources>

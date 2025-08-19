@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <!-- Autres couleurs -->
+    <color name="dark_green">#006400</color> <!-- Valeur hexadécimale de la couleur vert foncé -->
+    <color name="green_primary">#4CAF50</color> <!-- Exemple de couleur primaire verte -->
+
+    <color name="light_green">#81C784</color> <!-- Exemple de couleur verte claire -->
+
+    <color name="primary_green">#2E7D32</color> <!-- Vert foncé -->
+    <color name="gray">#757575</color> <!-- Gris neutre -->
+    <color name="background">#F5F5F5</color> <!-- Fond clair -->
+
+    <color name="red">#F44336</color>
+    <color name="orange">#FF9800</color>
+
+
+
+
+</resources>

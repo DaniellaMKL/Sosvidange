@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "211343321582",
+    "firebase_url": "https://sayabmoukeli-default-rtdb.firebaseio.com",
+    "project_id": "sayabmoukeli",
+    "storage_bucket": "sayabmoukeli.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:211343321582:android:d6b679143138a67eb306ff",
+        "android_client_info": {
+          "package_name": "com.ap2.sosvidange"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "211343321582-11du6h15t9b5vcgc4krr0dl6bvfk4d89.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.ap2.sosvidange",
+            "certificate_hash": "a4e76b36ca1348043bc5abdafe46d748a87ec2d6"
+          }
+        },
+        {
+          "client_id": "211343321582-r9lt9r377s4vs65ftifknmjb082s55b1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCBu5S8ucXLQff8JoSlTCVHWQyuni3SIsY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "211343321582-r9lt9r377s4vs65ftifknmjb082s55b1.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
